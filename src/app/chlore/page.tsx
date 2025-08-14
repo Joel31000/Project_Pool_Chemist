@@ -97,7 +97,7 @@ export default function ChlorePage() {
       </Card>
 
       {result && (
-        <Alert className="mt-8">
+        <Alert className="mt-8 bg-card/50">
           <CheckCircle2 className="h-4 w-4" />
           <AlertTitle className="font-headline">Résultat du calcul</AlertTitle>
           <AlertDescription>
@@ -129,7 +129,7 @@ export default function ChlorePage() {
 
       <div className="text-center mt-8">
         <Button variant="link" asChild>
-          <Link href="/">Retour à l'accueil</Link>
+          <Link href="/">Retour au Dashboard</Link>
         </Button>
       </div>
     </div>
