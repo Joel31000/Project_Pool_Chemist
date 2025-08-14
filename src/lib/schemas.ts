@@ -21,3 +21,7 @@ export const phSchema = z.object({
 export const chloreSchema = z.object({
   volume: positiveNumberSchema,
 });
+
+export const oxygeneSchema = z.object({
+  volume: positiveNumberSchema,
+});

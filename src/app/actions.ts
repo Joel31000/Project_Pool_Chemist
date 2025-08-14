@@ -1,7 +1,7 @@
 'use server';
 
 import type { z } from 'zod';
-import { chloreSchema, phSchema } from '@/lib/schemas';
+import { chloreSchema, phSchema, oxygeneSchema } from '@/lib/schemas';
 
 const PH_OPTIMAL = 7.0;
 
@@ -41,6 +41,19 @@ export async function calculateChlore(data: z.infer<typeof chloreSchema>) {
 
   const { volume } = validatedFields.data;
   const dose = Math.round(150 * (volume / 10));
+
+  return { success: true, data: { dose } };
+}
+
+export async function calculateOxygene(data: z.infer<typeof oxygeneSchema>) {
+  const validatedFields = oxygeneSchema.safeParse(data);
+
+  if (!validatedFields.success) {
+    return { success: false, error: 'Données invalides. Veuillez vérifier le champ.' };
+  }
+
+  const { volume } = validatedFields.data;
+  const dose = (volume / 10) * 2;
 
   return { success: true, data: { dose } };
 }

@@ -6,12 +6,12 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import { TestTube, Waves, ChevronRight } from 'lucide-react';
+import { TestTube, Waves, ChevronRight, Wind } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Home() {
   return (
-    <div className="container mx-auto max-w-3xl py-12 px-4">
+    <div className="container mx-auto max-w-4xl py-12 px-4">
       <div className="text-center mb-12">
         <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl font-headline">
           Assistant Piscine
@@ -22,8 +22,8 @@ export default function Home() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-        <Card className="hover:shadow-lg transition-shadow duration-300">
+      <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <Card className="hover:shadow-lg transition-shadow duration-300 flex flex-col">
           <CardHeader>
             <div className="flex items-center gap-4">
               <div className="bg-primary/10 p-3 rounded-full">
@@ -35,11 +35,13 @@ export default function Home() {
               </div>
             </div>
           </CardHeader>
-          <CardContent>
+          <CardContent className="flex-grow">
             <p className="text-sm text-muted-foreground mb-4">
               Ramenez le pH de l’eau à une valeur optimale pour assurer le
               confort des baigneurs et l’efficacité des désinfectants.
             </p>
+          </CardContent>
+          <CardContent>
             <Button asChild className="w-full" variant="outline">
               <Link href="/ph">
                 Calculer le pH
@@ -49,7 +51,7 @@ export default function Home() {
           </CardContent>
         </Card>
 
-        <Card className="hover:shadow-lg transition-shadow duration-300">
+        <Card className="hover:shadow-lg transition-shadow duration-300 flex flex-col">
           <CardHeader>
             <div className="flex items-center gap-4">
               <div className="bg-primary/10 p-3 rounded-full">
@@ -61,14 +63,44 @@ export default function Home() {
               </div>
             </div>
           </CardHeader>
-          <CardContent>
+          <CardContent className="flex-grow">
             <p className="text-sm text-muted-foreground mb-4">
               Calculez la dose de chlore choc nécessaire pour désinfecter
               rapidement l'eau et éliminer les impuretés.
             </p>
+          </CardContent>
+          <CardContent>
             <Button asChild className="w-full" variant="outline">
               <Link href="/chlore">
                 Calculer le chlore
+                <ChevronRight className="ml-2 h-4 w-4" />
+              </Link>
+            </Button>
+          </CardContent>
+        </Card>
+
+        <Card className="hover:shadow-lg transition-shadow duration-300 flex flex-col">
+          <CardHeader>
+            <div className="flex items-center gap-4">
+              <div className="bg-primary/10 p-3 rounded-full">
+                <Wind className="h-8 w-8 text-primary" />
+              </div>
+              <div>
+                <CardTitle className="font-headline">Oxygène Actif</CardTitle>
+                <CardDescription>Traitement puissant anti-algues.</CardDescription>
+              </div>
+            </div>
+          </CardHeader>
+          <CardContent className="flex-grow">
+            <p className="text-sm text-muted-foreground mb-4">
+              Utilisez l'oxygène actif pour un traitement choc puissant, idéal
+              pour rattraper une eau verte ou trouble.
+            </p>
+          </CardContent>
+          <CardContent>
+            <Button asChild className="w-full" variant="outline">
+              <Link href="/oxygene">
+                Calculer l'oxygène actif
                 <ChevronRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
