@@ -108,6 +108,9 @@ export default function ChlorePage() {
               Pour un traitement de désinfection efficace.
             </p>
             <p className="text-xs mt-4">
+              <strong>Dosage de référence :</strong> 150g pour 10m³.
+            </p>
+            <p className="text-xs mt-4">
               <strong>Précaution :</strong> Effectuez ce traitement le soir,
               filtration en marche, et sans baigneurs. Vérifiez le taux de
               chlore avant de vous baigner à nouveau.

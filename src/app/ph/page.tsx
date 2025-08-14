@@ -131,6 +131,9 @@ export default function PhPage() {
                 <p className="text-muted-foreground">
                   Pour ramener le pH de votre piscine à la valeur idéale de 7.0.
                 </p>
+                 <p className="text-xs mt-4">
+                  <strong>Dosage de référence :</strong> 100g de {result.product} pour 10m³ modifie le pH de {result.product === 'PH-' ? '-' : '+'}0,1.
+                </p>
                 <p className="text-xs mt-4">
                   <strong>Conseil :</strong> Dissolvez le produit dans un seau
                   d'eau avant de le répartir uniformément dans la piscine.
