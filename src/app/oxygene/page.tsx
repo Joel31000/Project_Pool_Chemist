@@ -40,7 +40,7 @@ export default function OxygenePage() {
   const form = useForm<OxygeneFormData>({
     resolver: zodResolver(oxygeneSchema),
     defaultValues: {
-      volume: undefined,
+      volume: '',
     },
   });
 

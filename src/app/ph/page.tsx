@@ -43,8 +43,8 @@ export default function PhPage() {
   const form = useForm<PhFormData>({
     resolver: zodResolver(phSchema),
     defaultValues: {
-      volume: undefined,
-      ph: undefined,
+      volume: '',
+      ph: '',
     },
   });
 

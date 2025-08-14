@@ -40,7 +40,7 @@ export default function ChlorePage() {
   const form = useForm<ChloreFormData>({
     resolver: zodResolver(chloreSchema),
     defaultValues: {
-      volume: undefined,
+      volume: '',
     },
   });
 
